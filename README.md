@@ -24,14 +24,14 @@
 - **Buffed:** security on 3 generative AI apps built with AWS Solutions Architects: prompt-injection defences, rate limits, least-privilege IAM. 490+ commits, and one app is now piloted in first-year Science
 - **Achievement unlocked:** demoed to higher-ed leaders at HESA's AI-cademy 2026
 
-## ✈️ Patch 2026.05 · Nav Canada
+<details>
+<summary><b>📦 Older patches</b></summary>
+
+### ✈️ Patch 2026.05 · Nav Canada
 
 - **Added:** ARIMA and Prophet forecasts that Finance now builds fiscal-year budgets on
 - **Added:** the variance and volatility module of the team's forecast dashboard (React, TypeScript, Flask)
 - **Achievement unlocked:** co-authored [*ForeACT*](https://doi.org/10.1145/3837062.3838885), published at ACM/IEEE MODELS 2026
-
-<details>
-<summary><b>📦 Older patches</b></summary>
 
 ### 🔌 Patch 2026.01 · Aether Automation
 
